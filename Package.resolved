@@ -1,0 +1,15 @@
+{
+  "originHash" : "971454aa553a576050f5dd7d3d9d51e4164d36aecfbb8edc3d8de6d09312f310",
+  "pins" : [
+    {
+      "identity" : "waelib",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/DmT021/WAELib",
+      "state" : {
+        "branch" : "main",
+        "revision" : "994cc0d18367f3dabac3120b126f64feff92e5dd"
+      }
+    }
+  ],
+  "version" : 3
+}
